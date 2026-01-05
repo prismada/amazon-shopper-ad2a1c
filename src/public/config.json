@@ -1,0 +1,8 @@
+{
+  "name": "Amazon Shopping Agent",
+  "tagline": "Search, compare, and find products on Amazon",
+  "example": "Find the best rated wireless headphones under $100",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "Amazon Shopping Agent is working..."
+}
